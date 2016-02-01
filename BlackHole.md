@@ -8,10 +8,10 @@ Welcome to the BlackHole wiki!
 - 가장 먼저, ___ 에서 해당 소스코드를 다운로드 받습니다.
 
 - 다운로드 폴더 중, Debug 폴더로 들어가, 아래와 같이 명령어를 입력합니다.
-   $ make
+  * make
 
 - 해당 폴더에서, 아래와 같은 명령어를 통해 알고리즘을 수행합니다.
-   $ ./BlackHole $ $ $ $
+  * ./BlackHole $ $ $ $
 
 - 
 
