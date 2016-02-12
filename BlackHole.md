@@ -9,8 +9,13 @@ Welcome to the BlackHole wiki!
 **Installation & Running**
 
 - 가장 먼저, 에서 해당 소스코드를 다운로드 받습니다.
+  * wget https://github.com/kujungmul/BlackHole/archive/master.zip
 
-- 다운로드 폴더 중, Debug 폴더로 들어가, 아래와 같이 명령어를 입력합니다.
+- 다운로드 받은 폴더의 압축을 해제하고 폴더를 이동합니다. 
+  * unzip master.zip
+  * cd BlackHole-master/Debug
+
+- make 연산을 수행하여 Compile 을 수행한다. make 연산을 수행하면 _BlackHole_ 실행파일이 생성되어진다. 
   * make
 
 - 해당 폴더에서, 아래와 같은 명령어를 통해 알고리즘을 수행합니다.
