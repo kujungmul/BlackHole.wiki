@@ -8,7 +8,7 @@ Welcome to the BlackHole wiki!
 
 **Installation & Running**
 
-- 가장 먼저, ___ 에서 해당 소스코드를 다운로드 받습니다.
+- 가장 먼저, 에서 해당 소스코드를 다운로드 받습니다.
 
 - 다운로드 폴더 중, Debug 폴더로 들어가, 아래와 같이 명령어를 입력합니다.
   * make
