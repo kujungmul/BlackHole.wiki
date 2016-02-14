@@ -4,11 +4,11 @@ This page describes the usage of "BlackHole" algorithm implementation.
 
 **Environment Setting**
 
-- This program must be run in linux 64-bit computational environment. You should remember that the result of program could be different in 32-bit computational environment.
+- This program must be run in linux 64-bi environment. You should remember that the result of program could be different in 32-bit environment.
 
 **Installation & Running**
 
-- Download BlackHole file in github.
+- Download the BlackHole file in github.
   * wget https://github.com/kujungmul/BlackHole/archive/master.zip
 
 - Follow the commands
