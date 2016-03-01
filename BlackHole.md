@@ -19,7 +19,8 @@ This page describes the usage of "BlackHole" algorithm implementation.
   * make 
 
 - Run the program
-  * ./BlackHole $ $ $ $
+  * ./BlackHole [Input Edge List] [Alpha] [MinPTS] [Pruning Rate]
+  * example) ./BlackHole ./Data/football.dat 0.01 5 0.1
 
 **File & Directory Structure**
 - Debug : including make file
