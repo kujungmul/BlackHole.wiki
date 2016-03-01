@@ -19,7 +19,7 @@ This page describes the usage of "BlackHole" algorithm implementation.
   * make 
 
 - Run the program
-  * ./BlackHole [Input Edge List] [Alpha] [MinPTS] [Pruning Rate]
+  * ./BlackHole [Input Edge List FILE] [Alpha] [MinPTS] [Pruning Rate]
   * example) ./BlackHole ../Data/football.dat 0.01 5 0.1
 
 **File & Directory Structure**
@@ -29,7 +29,9 @@ This page describes the usage of "BlackHole" algorithm implementation.
 
 
 **Output Data**
-- 
+- [Input Edge List FILE]_position.out : Index / X / Y : each row means index, x, and y position. there is no clustering information
+- [Input Edge List FILE]_position.out_MinPts [MinPTS]_RemovePrecent [PruningRate]_EPS [EstimationParam].dat : Index / clusterID / core : this file include each node's cluster information
+
 
 
 If you have any question, feel free to email me. (kujungmul@gmail.com)
