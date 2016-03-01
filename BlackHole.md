@@ -20,11 +20,16 @@ This page describes the usage of "BlackHole" algorithm implementation.
 
 - Run the program
   * ./BlackHole [Input Edge List] [Alpha] [MinPTS] [Pruning Rate]
-  * example) ./BlackHole ./Data/football.dat 0.01 5 0.1
+  * example) ./BlackHole ../Data/football.dat 0.01 5 0.1
 
 **File & Directory Structure**
 - Debug : including make file
-- Data : football, synthetic network data
+- Data : football, synthetic network data & output data
 - src : source code and header file
+
+
+**Output Data**
+- 
+
 
 If you have any question, feel free to email me. (kujungmul@gmail.com)
